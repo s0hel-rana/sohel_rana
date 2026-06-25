@@ -16,7 +16,7 @@
     --bg-secondary: #1a1a22;
     --bg-card: #22222c;
     --bg-card-hover: #2a2a36;
-    --accent: #ffc86b;
+    --accent: #008000;
     --accent-dim: rgba(255, 200, 107, 0.15);
     --accent-glow: rgba(255, 200, 107, 0.35);
     --text-primary: #f0f0f5;
@@ -43,6 +43,23 @@ body {
     color: var(--text-primary);
     line-height: 1.7;
     overflow-x: hidden;
+}
+
+/* ---- Cursor Trail ---- */
+#fireworksCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 99990;
+}
+
+@media (max-width: 768px) {
+    #fireworksCanvas {
+        display: none !important;
+    }
 }
 
 a {
